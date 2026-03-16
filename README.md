@@ -25,7 +25,7 @@ https://www.linkedin.com/in/jose-alves-5a9bb1366
 ## 🚀 Sobre mim
 
 Sou estudante de tecnologia interessado em programação, desenvolvimento de sistemas e aprendizado contínuo.  
-Estou estudando linguagens como **Python, HTML e CSS** e buscando desenvolver projetos para aprimorar minhas habilidades.
+Estou estudando a linguagem **Python** e buscando desenvolver projetos para aprimorar minhas habilidades.
 
 ---
 
