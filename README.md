@@ -17,6 +17,8 @@
 ---
 
 ## 📫 Contato
+email:
+ze4lvess@gmail.com
 
 LinkedIn:  
 https://www.linkedin.com/in/jose-alves-5a9bb1366
